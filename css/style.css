@@ -1,0 +1,251 @@
+/* ==========================================
+   Electricity Bill Calculator
+   Custom Stylesheet
+========================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+    background:linear-gradient(135deg,#0f172a,#1e40af,#2563eb);
+
+}
+
+/* Card */
+
+.bill-card{
+
+    background:#ffffff;
+
+    padding:35px;
+
+    border-radius:20px;
+
+    box-shadow:0 20px 45px rgba(0,0,0,.18);
+
+    transition:.3s;
+
+}
+
+.bill-card:hover{
+
+    transform:translateY(-5px);
+
+}
+
+/* Logo */
+
+.logo{
+
+    width:90px;
+
+    height:90px;
+
+    object-fit:contain;
+
+    background:#ffffff;
+
+    border-radius:50%;
+
+    padding:8px;
+
+    box-shadow:0 8px 20px rgba(0,0,0,.15);
+
+    transition:.3s;
+
+}
+
+.logo:hover{
+
+    transform:scale(1.08) rotate(8deg);
+
+}
+
+/* Input */
+
+.form-control{
+
+    border-radius:12px;
+
+    border:2px solid #dbeafe;
+
+    padding:14px;
+
+}
+
+.form-control:focus{
+
+    border-color:#2563eb;
+
+    box-shadow:0 0 12px rgba(37,99,235,.25);
+
+}
+
+/* Button */
+
+.btn-primary{
+
+    border:none;
+
+    border-radius:12px;
+
+    padding:14px;
+
+    font-weight:600;
+
+    background:linear-gradient(90deg,#2563eb,#1d4ed8);
+
+    transition:.3s;
+
+}
+
+.btn-primary:hover{
+
+    transform:scale(1.02);
+
+}
+
+/* Result */
+
+.result-box{
+
+    background:#f8fafc;
+
+    border-left:6px solid #2563eb;
+
+    padding:20px;
+
+    border-radius:12px;
+
+}
+
+.table{
+
+    margin-bottom:0;
+
+}
+
+.table th{
+
+    width:55%;
+
+    background:#eff6ff;
+
+}
+
+.table td{
+
+    background:#ffffff;
+
+}
+
+/* Tariff */
+
+.tariff{
+
+    margin-top:25px;
+
+    background:#eef7ff;
+
+    padding:20px;
+
+    border-radius:12px;
+
+}
+
+.tariff ul{
+
+    margin:0;
+
+    padding-left:22px;
+
+}
+
+.tariff li{
+
+    margin-bottom:8px;
+
+    color:#334155;
+
+}
+
+/* Alert */
+
+.alert{
+
+    border-radius:12px;
+
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+    .bill-card{
+
+        padding:25px;
+
+    }
+
+    .logo{
+
+        width:75px;
+
+        height:75px;
+
+    }
+
+    h2{
+
+        font-size:28px;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    body{
+
+        padding:15px;
+
+    }
+
+    .bill-card{
+
+        padding:20px;
+
+    }
+
+    .logo{
+
+        width:65px;
+
+        height:65px;
+
+    }
+
+    h2{
+
+        font-size:24px;
+
+    }
+
+}
